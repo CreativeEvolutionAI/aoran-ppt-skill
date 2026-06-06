@@ -1,0 +1,6 @@
+interface:
+  display_name: "Aoran PPT Skill"
+  short_description: "Document-to-image PPT workflow"
+  default_prompt: "Use $aoran-ppt-skill to turn my document into a polished image-based PPT deck."
+policy:
+  allow_implicit_invocation: true

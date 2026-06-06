@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+*.zip
+*.pptx
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
